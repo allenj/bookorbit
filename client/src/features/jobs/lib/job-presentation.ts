@@ -19,6 +19,7 @@ import {
   ScanSearch,
   Sparkles,
   StepForward,
+  TextSearch,
   UserSearch,
   X,
 } from '@lucide/vue'
@@ -51,6 +52,7 @@ const TYPE_ICONS: Partial<Record<JobType, Component>> = {
   'author-enrichment': UserSearch,
   'bulk-run': Layers,
   'story-guide-import': Import,
+  'text-index': TextSearch,
 }
 
 /** A type this page does not know yet still gets an icon. */

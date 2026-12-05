@@ -23,6 +23,7 @@ export const JOB_TYPES = [
   "author-enrichment",
   "bulk-run",
   "story-guide-import",
+  "text-index",
 ] as const;
 export type JobType = (typeof JOB_TYPES)[number];
 
